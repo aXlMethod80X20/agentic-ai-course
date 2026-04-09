@@ -10,12 +10,12 @@
   :root {
     --bg: #0a0a0f;
     --surface: #111118;
-    --border: #1e1e2e;
+    --border: #272740;
     --accent: #00e5c0;
     --accent2: #ff5e5b;
     --accent3: #ffd166;
-    --text: #e8e8f0;
-    --muted: #6e6e8a;
+    --text: #f0f0f8;
+    --muted: #9898b8;
     --card: #14141f;
     --progress-h: 4px;
   }
@@ -266,7 +266,7 @@
   h2 .hl2 { color: var(--accent2); }
   h2 .hl3 { color: var(--accent3); }
 
-  p { color: #b0b0c8; margin-bottom: 1.25rem; font-size: 1.05rem; }
+  p { color: #c8c8e0; margin-bottom: 1.25rem; font-size: 1.05rem; }
   p:last-child { margin-bottom: 0; }
 
   strong { color: var(--text); font-weight: 600; }
@@ -385,7 +385,7 @@
 
   .contrast-box ul li {
     font-size: 0.9rem;
-    color: #b0b0c8;
+    color: #c8c8e0;
     display: flex;
     align-items: flex-start;
     gap: 0.6rem;
@@ -502,7 +502,7 @@
     margin: 2rem 0;
     font-family: 'DM Mono', monospace;
     font-size: 0.8rem;
-    color: #a8a8c8;
+    color: #c0c0dc;
     line-height: 1.8;
     overflow-x: auto;
     position: relative;
@@ -634,7 +634,7 @@
   .scenario-inner {
     padding: 1.25rem 1.5rem;
     font-size: 0.88rem;
-    color: #b0b0c8;
+    color: #c8c8e0;
     line-height: 1.7;
     border-top: 1px solid var(--border);
   }
@@ -739,7 +739,7 @@
     display: flex;
     gap: 0.75rem;
     font-size: 0.9rem;
-    color: #b0b0c8;
+    color: #c8c8e0;
     align-items: flex-start;
     line-height: 1.5;
   }
@@ -863,7 +863,7 @@
   <div class="hero-grid"></div>
   <div class="hero-glow"></div>
   <div class="hero-content">
-    <div class="hero-tag">15-Minute Crash Course · Easter 2025</div>
+    <div class="hero-tag">15-Minute Crash Course · April 2026</div>
     <h1>Agentic AI <em>&</em> Data:<br>Why This Changes Everything</h1>
     <p class="hero-sub">The shift from AI that answers questions to AI that <em>takes action</em> — and why data is the difference between agents that help and agents that hallucinate.</p>
     <div class="hero-meta">
@@ -1324,7 +1324,7 @@
 
     <div class="share-row">
       <button class="share-btn primary" onclick="copyLink()">📋 Copy Link to Share</button>
-      <a class="share-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=encodeURIComponent(window.location.href)" target="_blank">🔗 Share on LinkedIn</a>
+      <button class="share-btn" onclick="shareLinkedIn()">🔗 Share on LinkedIn</button>
     </div>
 
     <p style="margin-top: 2.5rem; font-size: 0.85rem; color: var(--muted); font-style: italic;">Built in an Easter break with a couple of prompts. Knowledge should be free and fast. Share it forward.</p>
@@ -1410,6 +1410,12 @@
       btn.textContent = '✓ Copied!';
       setTimeout(() => btn.textContent = original, 2000);
     });
+  }
+
+  // ─── Share on LinkedIn
+  function shareLinkedIn() {
+    const url = 'https://www.linkedin.com/sharing/share-offsite/?url=' + encodeURIComponent(window.location.href);
+    window.open(url, '_blank', 'noopener');
   }
 </script>
 </body>
